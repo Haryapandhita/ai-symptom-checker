@@ -6,7 +6,9 @@ The core uses **Natural Language Processing (NLP)** with NLTK and scikit-learn. 
 
 > ⚠️ **Disclaimer:** This is a student project for educational purposes only. It is **not** a medical device and is **not** a substitute for professional medical advice, diagnosis, or treatment. In an emergency, call 911 (US) or your local emergency number.
 
-*Course: Module 03, AI in Healthcare (peer-reviewed assignment)*
+*Course: **ITAI 2372 · Artificial Intelligence Applications** · Final Project (built on my Module 03 "AI in Healthcare" assignment)* · Author: Mourinho Hernanto
+
+📊 Slides: [`docs/Final_Project_Mourinho_Hernanto_ITAI2372.pdf`](docs/Final_Project_Mourinho_Hernanto_ITAI2372.pdf)
 
 ---
 
@@ -76,7 +78,11 @@ The core uses **Natural Language Processing (NLP)** with NLTK and scikit-learn. 
 - Has an optional **Gemini LLM second opinion**, clearly labelled and never allowed to override the safety rules.
 - Stores no data and logs nothing.
 
-> 📸 *Add a screenshot here after running the app:* `![App screenshot](screenshot.png)`
+**Screenshots** (real outputs from the running app):
+
+| Everyday cold symptoms → 🟢 Self-Care | Heart-attack warning signs → 🔴 Emergency |
+|---|---|
+| ![Self-care example](docs/screenshots/app_selfcare.png) | ![Emergency example](docs/screenshots/app_emergency.png) |
 
 ---
 
@@ -142,6 +148,7 @@ ai-symptom-checker/
 ├── llm_assistant.py    # Optional Gemini LLM second opinion
 ├── tests/
 │   └── test_engine.py  # 22 automated tests (pytest)
+├── docs/               # slides and app screenshots
 ├── requirements.txt
 └── README.md
 ```
