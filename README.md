@@ -10,6 +10,15 @@ The core uses **Natural Language Processing (NLP)** with NLTK and scikit-learn. 
 
 ---
 
+## Technologies used
+- **Python 3.9+**
+- **NLTK** (tokenization, stemming) and **scikit-learn** (TF-IDF, cosine similarity) for the NLP engine
+- **Streamlit** for the web interface
+- **Google Gemini** (`google-genai`) for the optional LLM second opinion
+- **pytest** for the 22 automated tests
+
+---
+
 ## Table of contents
 1. [The healthcare innovation](#1-the-healthcare-innovation-ai-symptom-checkers)
 2. [What the app does](#2-what-the-app-does)
@@ -197,6 +206,11 @@ These are actual outputs from the app:
 | Cough and runny nose, no chest pain | Common Cold (Moderate) | 🟢 Self-Care |
 
 The last row shows negation handling: "no chest pain" does **not** trigger the chest-pain red flag. The fourth row shows the hallmark rule: headache + fever is escalated because of the word "severe", but it is not labelled meningitis without a stiff neck or confusion.
+
+**Key findings**
+- **Negation handling is essential for safety**: without it, "no chest pain" would trigger an emergency.
+- **Rules plus NLP is safer than NLP alone**: red-flag rules guarantee emergency advice, while TF-IDF matching handles everyday wording.
+- **Requiring hallmark signs reduces false alarms**: headache + fever is not labelled meningitis without a stiff neck or confusion.
 
 ---
 
